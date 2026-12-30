@@ -1,6 +1,6 @@
 # Uniac
 
-Uniac is a cloud platform for AI agents to build and run web apps, websites, agents, databases and background workers. A coding agent such as Claude Code, Grok Build (formerly Cursor) or Codex describes the application and the cloud resources it needs and deploys every service, and the dashboard shows what is running and what it costs. It is the quickest way to run your saas company, agent fleet, personal agents and agent computers.
+Uniac is a cloud platform for AI agents to build and run web apps, websites, agents, databases and background workers. A coding agent such as Claude Code, Grok Build or Codex describes the application and the cloud resources it needs and deploys every service, and the dashboard shows what is running and what it costs. It is the quickest way to run your saas company, agent fleet, personal agents and agent computers.
 
 - **Website:** [uniac.ai](https://uniac.ai)
 - **Documentation:** [docs.uniac.ai](https://docs.uniac.ai)
